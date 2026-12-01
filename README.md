@@ -87,6 +87,9 @@
 
 ### 🛠️ Experience
 
+#### 🚗 Bosch Subsidiary - Embedded Systems Architecture
+**Autumn 2026 - Now · Graduate Internship**
+
 #### ❄️ HVAC Embedded Control & CAN/LIN Communication
 **Autumn 2025 - Spring 2026 · Laboratory Industry–University Collaborative Project**
 
